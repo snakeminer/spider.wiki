@@ -7,10 +7,10 @@
 这个时候，scrapy就创建了__init__,items,pipelines,settings四个基本文件，还有一个spider文件夹用来存放主要的爬虫文件。
 items.py主要是定义一个存放爬取到的内容的容器。一般代码为：   
 
-`import scrapy
- class SnakeItem(scrapy.Item):
-    youritem = scrapy.Field()
-    `
+`import scrapy`
+ `class SnakeItem(scrapy.Item):
+ `youritem = scrapy.Field()`
+   
 
 settings主要进行一些参数的设定，意义不大。
 pipelines是把爬取的数据存放的最重要环节，我一般配合mongodb使用，所以待会先说明一下mongodb的安装和配置再讲pipelines。
